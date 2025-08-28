@@ -1,0 +1,111 @@
+StyleHub E-commerce Platform
+Welcome to StyleHub, a modern, feature-rich e-commerce platform built with React, TypeScript, and Firebase. This project showcases a dynamic shopping experience with features like a real-time product carousel and an intelligent AI assistant powered by Google's Gemini API.
+
+✨ Features
+Dynamic Product Carousel: A fully responsive, auto-scrolling carousel to showcase featured products.
+
+AI-Powered Chatbot: An intelligent assistant built with the Google Gemini API that remembers conversation history to help users with product questions, order tracking, and more.
+
+Real-time Database: Utilizes Firebase Firestore to manage product, user, and cart data in real-time.
+
+User Authentication: Secure sign-in and user management powered by Firebase Auth.
+
+Modern UI/UX: A clean, stylish interface built with Tailwind CSS and enhanced with smooth animations from Framer Motion.
+
+Toast Notifications: User-friendly feedback for actions like adding items to the cart.
+
+🛠️ Tech Stack
+Frontend: React, TypeScript
+
+Styling: Tailwind CSS, tailwind-scrollbar
+
+Animation: Framer Motion
+
+Backend & Database: Firebase (Firestore, Authentication) , Mongodb
+
+AI: Google Gemini API
+
+UI Components: shadcn/ui (used for Button, Card, Input, etc.)
+
+Notifications: Sonner
+
+🚀 Getting Started
+Follow these instructions to set up and run the project on your local machine.
+
+1. Prerequisites
+Node.js (v18 or later)
+
+npm or yarn
+
+2. Clone the Repository
+git clone https://github.com/your-username/stylehub.git
+cd stylehub
+
+3. Install Dependencies
+npm install
+# OR
+yarn install
+
+4. Set Up Environment Variables (Crucial Step)
+The AI Chatbot requires a Google Gemini API key to function. You must store this key in a local environment file for security.
+
+Get your API Key: Create a Gemini API key from the Google AI Studio.
+
+Create a .env file: In the root directory of the project (the same level as package.json), create a new file named .env.
+
+Add the API Key: Open the .env file and add your key. The VITE_ prefix is required for Vite-based projects.
+
+VITE_GEMINI_API_KEY="AIzaSy...YOUR_SECRET_API_KEY_HERE"
+
+⚠️ Important: Never commit the .env file to Git or share it publicly. It should be listed in your .gitignore file.
+
+5. Run the Development Server
+After setting up your environment variables, start the development server.
+
+npm run dev
+# OR
+yarn dev
+
+The application should now be running on  http://127.0.0.1:8080/
+📦 Key Components
+ProductCarousel.tsx
+This component displays a responsive carousel of featured products fetched from Firebase. It includes:
+
+Auto-scrolling functionality that pauses on hover.
+
+Dynamic resizing for mobile, tablet, and desktop views.
+
+"Add to Cart" functionality with user feedback.
+
+Customizable currency symbol (currently set to Rupee ₹).
+
+ChatBot.tsx
+This component provides a floating AI assistant. Its features include:
+
+Direct integration with the Google Gemini API.
+
+Conversation Memory: The chatbot sends the chat history with each request, allowing for contextual follow-up questions.
+
+A clean, animated UI with custom scrollbars.
+
+Quick action buttons to help users start a conversation.
+
+Secure API key handling using environment variables.
+
+🤝 Contributing
+Contributions are welcome! If you'd like to improve StyleHub, please follow these steps:
+
+Fork the repository.
+
+Create a new branch (git checkout -b feature/your-feature-name).
+
+Make your changes.
+
+Commit your changes (git commit -m 'Add some amazing feature').
+
+Push to the branch (git push origin feature/your-feature-name).
+
+Open a Pull Request.
+
+📜 License
+This project is licensed under the MIT License. See the LICENSE file for details.
