@@ -41,12 +41,15 @@ npm or yarn
 git clone https://github.com/your-username/stylehub.git
 cd stylehub
 
-3. Install Dependencies
+4.install the correct version for Tailwind v3
+   npm install -D tailwind-scrollbar@^3.0.0
+
+5. Install Dependencies
 npm install
 # OR
 yarn install
 
-4. Set Up Environment Variables (Crucial Step)
+6. Set Up Environment Variables (Crucial Step)
 The AI Chatbot requires a Google Gemini API key to function. You must store this key in a local environment file for security.
 
 Get your API Key: Create a Gemini API key from the Google AI Studio.
@@ -108,4 +111,5 @@ Push to the branch (git push origin feature/your-feature-name).
 Open a Pull Request.
 
 📜 License
+
 This project is licensed under the MIT License. See the LICENSE file for details.
